@@ -175,6 +175,11 @@ Observations:
 ### train Accuracy
 ![Tensorboard](images/tensorboard/avg_train_accuracy.png)
 ---
+# Some result
+![result](images/test/test_image.png)
+-
+![result](images/test/test_image.png)
+---
 # 📈 TensorBoard
 
 Training metrics are logged using TensorBoard.
