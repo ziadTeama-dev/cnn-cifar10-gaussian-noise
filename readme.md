@@ -168,7 +168,13 @@ Observations:
 - Gaussian Noise acted as an effective regularization technique without sacrificing classification performance.
 
 ---
-
+# Tensorboard (orange the without guasian & blue with Guassion)
+### Test Accuracy
+![Tensorboard](images/tensorboard/avg_test_accuracy.png)
+--
+### train Accuracy
+![Tensorboard](images/tensorboard/avg_train_accuracy.png.png)
+---
 # 📈 TensorBoard
 
 Training metrics are logged using TensorBoard.
