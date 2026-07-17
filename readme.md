@@ -163,8 +163,8 @@ However, the training behavior was noticeably different.
 Observations:
 
 - No noticeable overfitting.
-- The difference between **Training Accuracy** and **Test Accuracy** remained around **2%** was higher to **Test Accuracy**.
-- During most of the training process, the **Test Accuracy was slightly higher than the Training Accuracy**, indicating improved generalization.
+- The difference between **Training Accuracy** and **Test Accuracy** remained around **2%** **Test Accuracy** was higher.
+- During most of the training process, the **Test Accuracy was slightly higher than the Training Accuracy even at the end of the training**, indicating improved generalization.
 - Gaussian Noise acted as an effective regularization technique without sacrificing classification performance.
 
 ---
@@ -173,7 +173,7 @@ Observations:
 ![Tensorboard](images/tensorboard/avg_test_accuracy.png)
 --
 ### train Accuracy
-![Tensorboard](images/tensorboard/avg_train_accuracy.png.png)
+![Tensorboard](images/tensorboard/avg_train_accuracy.png)
 ---
 # 📈 TensorBoard
 
